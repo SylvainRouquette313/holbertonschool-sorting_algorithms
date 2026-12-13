@@ -1,0 +1,1 @@
+printf 'O(n)\nO(n^2)\nO(n^2)\n' > 1-O
