@@ -1,1 +1,3 @@
-printf 'O(n)\nO(n^2)\nO(n^2)\n' > 1-O
+O(n)
+O(n^2)
+O(n^2)
